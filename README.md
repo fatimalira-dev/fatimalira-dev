@@ -23,3 +23,7 @@ Computer Science student at New York Institute of Technology, concentrating in C
 ## Current interests
 
 Building practical security tools, exploring critical infrastructure resilience, and improving my software engineering skills through hands-on projects.
+
+## Cybersecurity learning
+
+[TryHackMe profile](https://tryhackme.com/p/liratabassum21) — ongoing hands-on cybersecurity training, including OSINT practice.
