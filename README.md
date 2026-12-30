@@ -16,8 +16,8 @@ Computer Science student at New York Institute of Technology, concentrating in N
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| Airport SOC Lab | Simulated security monitoring and endpoint investigations with Splunk and Sysmon | Lab completed; repository documentation in preparation |
-| CyberTrace | Cybercrime case management and SHA-256 evidence integrity verification | Portfolio implementation in preparation |
+| [Airport SOC Lab](https://github.com/fatimalira-dev/airport-soc-lab) | Airport-inspired security monitoring with Splunk, Sysmon and PowerShell | Original lab documented; synthetic fixture tests passed; live SPL validation pending |
+| [CyberTrace](https://github.com/fatimalira-dev/cybertrace) | Java/Spring Boot case management and SHA-256 evidence verification | Working prototype; API and browser tests passed |
 | Transit Guard | Subway service monitoring and synthetic cybersecurity event analysis | In development; live MTA integration pending |
 
 ## Current interests
