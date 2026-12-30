@@ -1,6 +1,6 @@
 # Hi, I'm Fatima Lira
 
-Computer Science student at New York Institute of Technology, concentrating in Network Security. Interested in cybersecurity engineering, security operations, and software development.
+Computer Science student at New York Institute of Technology, concentrating in Cybersecurity. Interested in cybersecurity engineering, security operations, and software development.
 
 **New York City | B.S. Computer Science, expected 2028 | Seeking Summer 2027 internships**
 
