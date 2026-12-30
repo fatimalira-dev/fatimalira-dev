@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Fatima Lira
 
-<!--
-**fatimalira-dev/fatimalira-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at New York Institute of Technology, concentrating in Network Security. Interested in cybersecurity engineering, security operations, and software development.
 
-Here are some ideas to get you started:
+**New York City | B.S. Computer Science, expected 2028 | Seeking Summer 2027 internships**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical skills
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square) ![Splunk](https://img.shields.io/badge/Splunk-222222?style=flat-square) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
+
+- **Security:** SIEM monitoring, log analysis, threat detection, incident response fundamentals
+- **Systems:** Windows, Kali Linux, Sysmon, Nmap
+- **Development:** Java, Python, SQL, Spring Boot, REST APIs, Git
+
+## Projects
+
+| Project | Focus | Status |
+| --- | --- | --- |
+| Airport SOC Lab | Simulated security monitoring and endpoint investigations with Splunk and Sysmon | Lab completed; repository documentation in preparation |
+| CyberTrace | Cybercrime case management and SHA-256 evidence integrity verification | Portfolio implementation in preparation |
+| Transit Guard | Subway service monitoring and synthetic cybersecurity event analysis | In development; live MTA integration pending |
+
+## Current interests
+
+Building practical security tools, exploring critical infrastructure resilience, and improving my software engineering skills through hands-on projects.
